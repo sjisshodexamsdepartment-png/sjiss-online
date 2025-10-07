@@ -1,0 +1,1 @@
+{% extends "dashboard_base.html" %}{% block content %}<h3>Teacher Dashboard</h3><p>Your Subjects:</p><ul>{% for s in subjects %}<li><a href="{{ url_for('teacher_enter', subject_id=s.id) }}">{{ s.name }}</a></li>{% endfor %}</ul>{% endblock %}
